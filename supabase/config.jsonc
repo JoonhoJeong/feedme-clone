@@ -1,0 +1,17 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // Only the settings this app needs are declared; `supabase config push` leaves everything else unchanged.
+  "project_id": "feedme-clone",
+
+  "auth": {
+    "site_url": "http://localhost:3000",
+    "additional_redirect_urls": ["http://localhost:3000/**"],
+    "enable_signup": true,
+
+    "email": {
+      "enabled": true,
+      // Email confirmation is off so sign-up signs the user in immediately.
+      "enable_confirmations": false
+    }
+  }
+}
