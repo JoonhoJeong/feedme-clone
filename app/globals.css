@@ -128,3 +128,23 @@
     @apply font-sans;
   }
 }
+/* 렌더링된 Markdown 본문 (features/url-to-markdown/markdown-view.tsx) */
+.markdown-body { font-size: 0.9375rem; line-height: 1.75; overflow-wrap: anywhere; }
+.markdown-body > :first-child { margin-top: 0; }
+.markdown-body > :last-child { margin-bottom: 0; }
+.markdown-body :is(h1, h2) { font-size: 1.25rem; font-weight: 600; margin: 1.6em 0 0.5em; letter-spacing: -0.01em; }
+.markdown-body :is(h3, h4) { font-size: 1.05rem; font-weight: 600; margin: 1.3em 0 0.4em; }
+.markdown-body p { margin: 0.8em 0; }
+.markdown-body :is(ul, ol) { padding-left: 1.4em; margin: 0.8em 0; }
+.markdown-body ul { list-style: disc; }
+.markdown-body ol { list-style: decimal; }
+.markdown-body li { margin: 0.25em 0; }
+.markdown-body a { text-decoration: underline; text-underline-offset: 3px; }
+.markdown-body img { max-width: 100%; height: auto; border-radius: var(--radius); }
+.markdown-body code { font-family: var(--font-mono); font-size: 0.85em; background: var(--muted); padding: 1px 5px; border-radius: 4px; }
+.markdown-body pre { background: var(--muted); border-radius: var(--radius); padding: 12px 14px; overflow-x: auto; margin: 1em 0; }
+.markdown-body pre code { background: none; padding: 0; font-size: 0.8125rem; line-height: 1.6; }
+.markdown-body blockquote { margin: 1em 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--border); color: var(--muted-foreground); }
+.markdown-body table { border-collapse: collapse; width: 100%; font-size: 0.875rem; margin: 1em 0; display: block; overflow-x: auto; }
+.markdown-body :is(th, td) { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
+.markdown-body th { background: var(--muted); }
