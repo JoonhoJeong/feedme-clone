@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 
-import { buildPayload, fileNameFromTitle, resolvePrompt } from "./export";
+import { buildPayload, fileNameFromTitle, resolvePrompt } from "@/features/markdown-export/export";
 import { extractMarkdown } from "./extract";
 import { parseHttpUrl } from "./url";
 
