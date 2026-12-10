@@ -13,6 +13,9 @@ export async function AuthHeader() {
     <header className="mx-auto flex w-full max-w-3xl items-center justify-end gap-2 px-4 pt-4 sm:px-6">
       {isSignedIn ? (
         <>
+          <Link href="/saved" className={buttonVariants({ variant: "ghost", size: "sm" })}>
+            저장한 글
+          </Link>
           <Link href="/settings" className={buttonVariants({ variant: "ghost", size: "sm" })}>
             설정
           </Link>
